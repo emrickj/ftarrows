@@ -1,5 +1,6 @@
-   10 rem follow the arrows v1.1
+   10 rem follow the arrows v1.11
    15 rem by john emrick
+   20 rem for more info, please visit https://github.com/emrickj/ftarrows
    25 fora=0to47
    30 readb:poke4096+a,b
    40 next
